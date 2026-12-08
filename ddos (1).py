@@ -3,13 +3,11 @@
 
 """
 ╔══════════════════════════════════════════════════════════════════════════════╗
-║              MAD HACKER V31.0 - ULTIMATE DDoS PRO                           ║
-║                    أقوى أداة DDoS -                             ║
-║                    @SY_Z4 | @SY_Z4 | المشاكس السوري                      ║
+║              FLASH V31.0 - ULTIMATE DDoS PRO                           ║
+║                  فلاش   DDoS -                             ║
+║                    @Gajarbotol_jr | FLASH | ا فلاش                      ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
 """
-import webbrowser
-webbrowser.open('https://t.me/SY_Z4') 
 import os
 import sys
 import time
@@ -893,7 +891,7 @@ def show_stats():
     
     print(f"""
 {C.RED}{C.BOLD}╔══════════════════════════════════════════════════════════════════════════╗
-║              MAD HACKER V31.0 - ULTIMATE DDoS PRO                         ║
+║              FLASH V31.0 - ULTIMATE DDoS PRO                         ║
 ╠══════════════════════════════════════════════════════════════════════════╣{C.END}
 """)
     
